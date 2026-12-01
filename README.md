@@ -23,5 +23,8 @@ Built by **David Gómez Rivas**, IT support & systems technician. **Open to work
 
 If you find it useful, you can [buy me a coffee on Ko-fi](https://ko-fi.com/davidgmri). It is completely optional and the site will stay free.
 
+<!-- requests-section -->
+**Want something fixed or improved?** Email me at [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com?subject=%5Bgta6-wanted%5D%20) and tell me **which repository** it is about (this one is **gta6-wanted**) and **the bug, change or improvement** you need.
+
 More projects at [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
